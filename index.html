@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Financial Report</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:beige;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+
+
+.outercard{
+    background:#f5f5f5;
+    width:500px;
+    padding:35px;
+    border-radius:35px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+    
+
+.title{
+    font-size:25px;
+    margin-bottom:20px;
+    color:#333;
+    font-weight: bold;
+}
+
+
+
+.innercard{
+    background:linear-gradient(180deg,#46a5df,#0a6ab3);
+    border-radius:35px;
+    padding:35px;
+    color:white;
+}
+
+
+
+.current{
+    text-align:left;
+    font-size:25px;
+}
+
+
+
+.money-row{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-top:5px;
+}
+
+
+
+.money{
+    font-size:40px;
+    font-weight:bold;
+}
+
+
+
+.details{
+    background:#0d4d82;
+    border:none;
+    color:white;
+    padding:8px 20px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+
+
+.category{
+    margin-top:25px;
+}
+
+
+
+.category button{
+    background:white;
+    border:none;
+    padding:10px 22px;
+    border-radius:20px;
+    cursor:pointer;
+    margin:0 10px;   
+}
+
+
+
+.button{
+    margin-top:30px;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border:none;
+    background:#083b63;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+}
+
+
+
+.text{
+    margin-top:10px;
+    font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="outercard">
+
+<div class="title">
+Financial Report, December 25, 2026
+</div>
+
+<div class="innercard">
+
+<div class="current">Current Money</div>
+
+<div class="money-row">
+<div class="money">$ 536,67</div>
+<button class="details">Details</button>
+</div>
+
+<div class="category">
+<button>Daily Bills</button>
+<button>Vehicle</button>
+<button>Meal Cost</button>
+</div>
+
+<button class="button">+</button>
+
+<div class="text">Add custom data</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
